@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ebook Educação Financeira</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9f6;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1, h2, h3 { color: #064420; }
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: linear-gradient(45deg, #0b8457, #d4af37);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+    .btn:hover { transform: scale(1.05); }
+    .hero {
+      background: linear-gradient(rgba(6,68,32,0.8), rgba(6,68,32,0.8)), url('https://picsum.photos/1200/600?finance') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+    .hero img { max-width: 200px; margin-bottom: 20px; }
+    .descricao { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+    .descricao img { max-width: 400px; border-radius: 12px; }
+    .beneficios li { margin-bottom: 10px; }
+    .depoimentos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: center; }
+    .card img { width: 70px; height: 70px; border-radius: 50%; margin-bottom: 10px; }
+    .preco { text-align: center; background: #e9f5ee; border-radius: 12px; padding: 40px 20px; }
+    .preco h2 { font-size: 2rem; margin-bottom: 20px; }
+    .preco .valor { font-size: 2.5rem; color: #0b8457; margin: 20px 0; }
+    .faq-item { margin-bottom: 15px; }
+    .faq-item h3 {
+      cursor: pointer;
+      background: #0b8457;
+      color: white;
+      padding: 12px;
+      border-radius: 8px;
+      margin: 0;
+    }
+    .faq-item p { display: none; padding: 10px; background: #f4f4f4; border-radius: 0 0 8px 8px; }
+    footer { background: #064420; color: white; text-align: center; padding: 20px; }
+    footer a { color: #d4af37; text-decoration: none; margin: 0 8px; }
+    @media(max-width:768px) { .descricao { flex-direction: column; text-align: center; } }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Capa do Ebook">
+    <h1>Transforme sua Vida Financeira</h1>
+    <p>Aprenda a organizar suas finanças, sair das dívidas, investir e construir liberdade financeira.</p>
+  </section>
+
+  <!-- DESCRIÇÃO -->
+  <section class="descricao">
+    <div>
+      <h2>Sobre o Ebook</h2>
+      <p>Este ebook é perfeito para quem deseja aprender a cuidar do dinheiro de forma prática e objetiva. Você aprenderá os fundamentos da educação financeira, dicas de poupança, controle de gastos e investimento, mesmo que nunca tenha estudado finanças.</p>
+      <ul class="beneficios">
+        <li>✔ Controle total sobre seus gastos</li>
+        <li>✔ Estratégias para poupar mais</li>
+        <li>✔ Introdução ao mundo dos investimentos</li>
+        <li>✔ Como sair das dívidas de forma planejada</li>
+        <li>✔ Mentalidade para construir riqueza</li>
+      </ul>
+    </div>
+    <img src="https://picsum.photos/400/500?money" alt="Ebook destaque">
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section>
+    <h2>O que dizem os leitores</h2>
+    <div class="depoimentos">
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="">
+        <p><strong>Ana Souza</strong></p>
+        <p>"Esse ebook mudou minha forma de lidar com dinheiro. Simples e direto ao ponto!"</p>
+      </div>
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="">
+        <p><strong>Marcos Lima</strong></p>
+        <p>"Com as dicas, consegui organizar minhas finanças e começar a investir."</p>
+      </div>
+      <div class="card">
+        <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="">
+        <p><strong>Clara Mendes</strong></p>
+        <p>"Gostei da clareza e dos exemplos práticos. Recomendo para todos!"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREÇO -->
+  <section class="preco">
+    <h2>Invista em Conhecimento</h2>
+    <p class="valor">R$ 39,90</p>
+    <p>Este valor é simbólico, apenas referência — o site é informativo.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <h2>Perguntas Frequentes</h2>
+    <div class="faq-item">
+      <h3>Preciso ter conhecimento prévio de finanças?</h3>
+      <p>Não! O ebook foi pensado para iniciantes, com linguagem simples e clara.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Quanto tempo leva para ver resultados?</h3>
+      <p>Depende do seu comprometimento, mas em poucas semanas já é possível notar mudanças positivas.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Funciona mesmo para quem tem dívidas?</h3>
+      <p>Sim, o ebook traz estratégias práticas para sair do vermelho e organizar as finanças.</p>
+    </div>
+    <div class="faq-item">
+      <h3>O ebook fala sobre investimentos?</h3>
+      <p>Sim, há uma introdução sobre como investir com segurança e diversificar seu dinheiro.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Posso compartilhar com amigos?</h3>
+      <p>O ebook é de uso individual, mas você pode indicar para outras pessoas.</p>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© 2025 Ebook Educação Financeira - Todos os direitos reservados.</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Email</a>
+    </p>
+  </footer>
+
+  <script>
+    // FAQ interativo
+    document.querySelectorAll(".faq-item h3").forEach(item => {
+      item.addEventListener("click", () => {
+        const p = item.nextElementSibling;
+        p.style.display = (p.style.display === "block") ? "none" : "block";
+      });
+    });
+  </script>
+
+</body>
+</html>
